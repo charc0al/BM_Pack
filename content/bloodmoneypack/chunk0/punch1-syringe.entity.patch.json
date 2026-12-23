@@ -131,7 +131,7 @@
 						},
 						"m_aValues": {
 							"type": "TArray<SEntityTemplateReference>",
-							"value": ["cafedc158d1919a6"],
+							"value": ["cafedc158d1919a6", "cafe7d4f9c2207c4"],
 							"postInit": true
 						}
 					},
